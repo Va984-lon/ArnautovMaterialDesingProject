@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="theme_primary">#535A92</color>
+    <color name="theme_onPrimary">#FFFFFF</color>
+    <color name="theme_primaryContainer">#DFE0FF</color>
+    <color name="theme_onPrimaryContainer">#3B4279</color>
+
+    <!-- Secondary -->
+    <color name="theme_secondary">#5B5D72</color>
+    <color name="theme_onSecondary">#FFFFFF</color>
+    <color name="theme_secondaryContainer">#E0E1F9</color>
+    <color name="theme_onSecondaryContainer">#434559</color>
+
+    <!-- Tertiary -->
+    <color name="theme_tertiary">#77536C</color>
+    <color name="theme_onTertiary">#FFFFFF</color>
+    <color name="theme_tertiaryContainer">#FFD7F0</color>
+    <color name="theme_onTertiaryContainer">#5D3C54</color>
+
+    <!-- Error -->
+    <color name="theme_error">#BA1A1A</color>
+    <color name="theme_onError">#FFFFFF</color>
+    <color name="theme_errorContainer">#FFDAD6</color>
+    <color name="theme_onErrorContainer">#93000A</color>
+
+    <!-- Neutral -->
+    <color name="theme_background">#FBF8FF</color>
+    <color name="theme_onBackground">#1B1B21</color>
+    <color name="theme_surface">#FBF8FF</color>
+    <color name="theme_onSurface">#1B1B21</color>
+
+    <!-- Neutral Variant -->
+    <color name="theme_surfaceVariant">#E3E1EC</color>
+    <color name="theme_onSurfaceVariant">#46464F</color>
+    <color name="theme_outline">#777680</color>
+</resources>
